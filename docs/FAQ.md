@@ -94,7 +94,9 @@ Lumaflip never needs **Full Disk Access**.
 
 - **No telemetry**, no analytics, no account, no cloud sync.
 - The only network traffic is:
-  - the **update check** (Sparkle, signed appcast on GitHub) — can be turned off;
+  - the **update check** (Sparkle on macOS, WinSparkle on Windows; signed appcast on GitHub, daily
+    only after you agree on the second start) — can be turned off; details in the
+    [privacy policy](https://brokoskokoli.github.io/lumaflip/privacy.html);
   - **map tiles** from Apple Maps — only after you click *Show Map* in the info panel or open the
     folder map. The image coordinates are sent to Apple at that point. Consent lasts until the
     window is closed; it is never stored.

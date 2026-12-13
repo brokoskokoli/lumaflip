@@ -9,6 +9,12 @@ refer to [SPEC.md](SPEC.md).
 
 ## [Unreleased]
 
+### Fixed
+
+- **Windows: no "Open with" entry for PSD and EXR** — the installer offered Lumaflip for `.psd`
+  and `.exr` although the Windows build has no decoder for them; the update removes these
+  entries again.
+
 ## [1.2.2] - 2026-10-12
 
 Arrow buttons on the image, and Windows now follows the Explorer window's sort order.

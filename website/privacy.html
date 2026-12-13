@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy – Lumaflip</title>
-<meta name="description" content="Lumaflip does not collect any personal data. What the app reads, what stays on your Mac and the only two network connections it can make.">
+<meta name="description" content="Lumaflip does not collect any personal data. What the app reads, what stays on your computer and the only network connections it can make.">
 <link rel="canonical" href="https://brokoskokoli.github.io/lumaflip/privacy.html">
 <link rel="alternate" hreflang="en" href="https://brokoskokoli.github.io/lumaflip/privacy.html">
 <link rel="alternate" hreflang="de" href="https://brokoskokoli.github.io/lumaflip/de/privacy.html">
@@ -51,7 +51,7 @@
 
   <main>
     <h1>Privacy Policy</h1>
-    <p class="updated">Applies to all versions of Lumaflip for macOS, Windows and Linux. Last updated: October 11, 2026.</p>
+    <p class="updated">Applies to all versions of Lumaflip for macOS, Windows and Linux. Last updated: December 13, 2026.</p>
 
     <div class="box"><b>In short:</b> Lumaflip does not collect, store or share any personal data. Your photos and everything Lumaflip learns about them stay on your computer.</div>
 
@@ -60,7 +60,14 @@
 
     <h2>The only network connections</h2>
     <ul>
-      <li><b>Update check (macOS).</b> Lumaflip asks <code>brokoskokoli.github.io</code> once a day whether a new version exists and downloads it from GitHub if you agree. Like any web request, this reveals your IP address and the app version to GitHub. You can turn automatic checks off in Settings → General.</li>
+      <li><b>Update check (macOS and Windows).</b> Lumaflip looks for new versions with Sparkle (macOS) or WinSparkle (Windows).
+        <ul>
+          <li><b>When:</b> nothing is checked before you decide. On the first start there is no check; on the second start Lumaflip asks whether it may check for updates automatically. Only if you agree does it check once a day. <i>Check for Updates…</i> (Lumaflip menu on macOS, File menu on Windows) checks once, only when you choose it.</li>
+          <li><b>Where:</b> the check downloads the update feed from GitHub Pages: <code>https://brokoskokoli.github.io/lumaflip/appcast.xml</code> (macOS) or <code>https://brokoskokoli.github.io/lumaflip/appcast-windows.xml</code> (Windows). If a newer version exists, Lumaflip asks you first; only after you agree is the update downloaded from GitHub Releases (<code>github.com</code>, which redirects to GitHub's download servers).</li>
+          <li><b>What is disclosed:</b> like any web request, these requests reveal your IP address to GitHub, and the request header contains the app name, the installed app version and the version of the updater. Nothing else is sent: no identifier, no system profile, no information about your files. GitHub's <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a> applies to these requests.</li>
+          <li><b>Opt-out:</b> turn the daily check on or off at any time in <i>Settings → General → “Automatically check for updates”</i>. On Windows an update is never installed without asking.</li>
+        </ul>
+        Linux builds have no update check; they are updated by your package manager.</li>
       <li><b>Maps (macOS).</b> Maps in the info panel and the folder map load only after you click “Show map” in that window. The map is provided by Apple (MapKit), so the coordinates of the area shown are sent to Apple. Your consent lasts until you close the window and is never stored.</li>
     </ul>
     <p>Nothing else connects to the internet. File names, metadata, ratings and image contents are never sent anywhere.</p>

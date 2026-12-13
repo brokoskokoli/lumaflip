@@ -293,8 +293,6 @@ public:
                 QStringLiteral("image/svg+xml"),
                 QStringLiteral("image/x-icon"),
                 QStringLiteral("image/vnd.ms-photo"),
-                QStringLiteral("image/x-exr"),
-                QStringLiteral("image/vnd.adobe.photoshop"),
                 QStringLiteral("image/x-adobe-dng")};
     }
 

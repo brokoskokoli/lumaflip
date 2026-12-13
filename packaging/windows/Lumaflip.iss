@@ -33,9 +33,11 @@
 #define ProgId "Lumaflip.Image"
 
 ; Image types offered in "Open with" (keep in sync with WinShell.cpp imageDocumentTypes()).
-#dim Exts[30] {"jpg", "jpeg", "jpe", "jfif", "png", "gif", "bmp", "dib", "tif", "tiff", "webp", "heic", "heif", \
-  "avif", "jxl", "svg", "svgz", "ico", "jxr", "wdp", "dds", "psd", "exr", "dng", "cr2", "cr3", "nef", "arw", \
-  "raf", "orf"}
+; No PSD/EXR: they have no Windows decoder yet (docs/WINDOWS.md).
+#dim Exts[28] {"jpg", "jpeg", "jpe", "jfif", "png", "gif", "bmp", "dib", "tif", "tiff", "webp", "heic", "heif", \
+  "avif", "jxl", "svg", "svgz", "ico", "jxr", "wdp", "dds", "dng", "cr2", "cr3", "nef", "arw", "raf", "orf"}
+; Offered up to 1.2.2 although Windows cannot decode them: an update removes the entries.
+#dim RemovedExts[2] {"psd", "exr"}
 ; Archives (browsed like folders, F-OPEN-10): only offered in "Open with", never registered
 ; as a default-app capability (the archive tool stays the default). No PDF: the Windows build
 ; has no PDF renderer (docs/WINDOWS.md).
@@ -119,6 +121,12 @@ Root: HKA; Subkey: "Software\{#AppName}\Capabilities\FileAssociations"; ValueTyp
 #endsub
 #define i
 #for {i = 0; i < DimOf(Exts); i++} AddExtension
+#sub RemoveExtension
+Root: HKA; Subkey: "Software\Classes\.{#RemovedExts[i]}\OpenWithProgids"; ValueType: none; ValueName: "{#ProgId}"; Flags: deletevalue
+Root: HKA; Subkey: "Software\Classes\Applications\{#AppExe}\SupportedTypes"; ValueType: none; ValueName: ".{#RemovedExts[i]}"; Flags: deletevalue
+Root: HKA; Subkey: "Software\{#AppName}\Capabilities\FileAssociations"; ValueType: none; ValueName: ".{#RemovedExts[i]}"; Flags: deletevalue
+#endsub
+#for {i = 0; i < DimOf(RemovedExts); i++} RemoveExtension
 ; ProgID and "Open with" entries for archives (no FileAssociations capability).
 Root: HKA; Subkey: "Software\Classes\{#ContainerProgId}"; ValueType: string; ValueName: ""; ValueData: "Archiv (Lumaflip)"; Flags: uninsdeletekey
 Root: HKA; Subkey: "Software\Classes\{#ContainerProgId}"; ValueType: string; ValueName: "FriendlyTypeName"; ValueData: "Archiv (Lumaflip)"
