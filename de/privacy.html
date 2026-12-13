@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Datenschutzerklärung – Lumaflip</title>
-<meta name="description" content="Lumaflip erhebt keine personenbezogenen Daten. Was die App liest, was auf dem Mac bleibt und welche zwei Netzwerkverbindungen sie überhaupt aufbauen kann.">
+<meta name="description" content="Lumaflip erhebt keine personenbezogenen Daten. Was die App liest, was auf dem Computer bleibt und welche Netzwerkverbindungen sie überhaupt aufbauen kann.">
 <link rel="canonical" href="https://brokoskokoli.github.io/lumaflip/de/privacy.html">
 <link rel="alternate" hreflang="en" href="https://brokoskokoli.github.io/lumaflip/privacy.html">
 <link rel="alternate" hreflang="de" href="https://brokoskokoli.github.io/lumaflip/de/privacy.html">
@@ -51,7 +51,7 @@
 
   <main>
     <h1>Datenschutzerklärung</h1>
-    <p class="updated">Gilt für alle Versionen von Lumaflip für macOS, Windows und Linux. Zuletzt aktualisiert: 11. Oktober 2026.</p>
+    <p class="updated">Gilt für alle Versionen von Lumaflip für macOS, Windows und Linux. Zuletzt aktualisiert: 13. Dezember 2026.</p>
 
     <div class="box"><b>Kurz gesagt:</b> Lumaflip erhebt, speichert und teilt keine personenbezogenen Daten. Die Fotos und alles, was Lumaflip über sie erfährt, bleiben auf dem eigenen Computer.</div>
 
@@ -60,7 +60,14 @@
 
     <h2>Die einzigen Netzwerkverbindungen</h2>
     <ul>
-      <li><b>Suche nach Updates (macOS).</b> Lumaflip fragt einmal täglich bei <code>brokoskokoli.github.io</code> nach, ob es eine neue Version gibt, und lädt sie nach Zustimmung von GitHub herunter. Wie jede Webanfrage übermittelt das die IP-Adresse und die App-Version an GitHub. Die automatische Suche lässt sich unter Einstellungen → Allgemein abschalten.</li>
+      <li><b>Suche nach Updates (macOS und Windows).</b> Lumaflip sucht mit Sparkle (macOS) bzw. WinSparkle (Windows) nach neuen Versionen.
+        <ul>
+          <li><b>Wann:</b> Vor einer Entscheidung wird nichts abgefragt. Beim ersten Start findet keine Suche statt; beim zweiten Start fragt Lumaflip, ob es automatisch nach Updates suchen darf. Nur nach Zustimmung sucht es einmal täglich. <i>Nach Updates suchen …</i> (unter macOS im Menü „Lumaflip“, unter Windows im Menü „Ablage“) sucht einmalig, nur wenn man es auswählt.</li>
+          <li><b>Wo:</b> Die Suche lädt den Update-Feed von GitHub Pages: <code>https://brokoskokoli.github.io/lumaflip/appcast.xml</code> (macOS) bzw. <code>https://brokoskokoli.github.io/lumaflip/appcast-windows.xml</code> (Windows). Gibt es eine neuere Version, fragt Lumaflip zuerst; erst nach Zustimmung wird das Update von GitHub Releases geladen (<code>github.com</code>, das auf die Download-Server von GitHub weiterleitet).</li>
+          <li><b>Was übermittelt wird:</b> Wie jede Webanfrage übermitteln diese Anfragen die IP-Adresse an GitHub; der Anfrage-Header enthält den App-Namen, die installierte App-Version und die Version des Updaters. Sonst wird nichts gesendet: keine Kennung, kein Systemprofil, keine Angaben über die eigenen Dateien. Für diese Anfragen gilt die <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</li>
+          <li><b>Abschalten:</b> Die tägliche Suche lässt sich jederzeit unter <i>Einstellungen → Allgemein → „Automatisch nach Updates suchen“</i> ein- und ausschalten. Unter Windows wird ein Update nie ohne Rückfrage installiert.</li>
+        </ul>
+        Linux-Versionen suchen nicht nach Updates; sie werden über die Paketverwaltung aktualisiert.</li>
       <li><b>Karten (macOS).</b> Karten im Infopanel und die Ordnerkarte werden erst geladen, nachdem in diesem Fenster auf „Karte einblenden“ geklickt wurde. Die Karte stammt von Apple (MapKit), daher werden die Koordinaten des angezeigten Ausschnitts an Apple gesendet. Die Zustimmung gilt, bis das Fenster geschlossen wird, und wird nie gespeichert.</li>
     </ul>
     <p>Sonst verbindet sich nichts mit dem Internet. Dateinamen, Metadaten, Bewertungen und Bildinhalte werden nirgendwohin gesendet.</p>
